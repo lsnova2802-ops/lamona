@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">  
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porcícola La Mona</title>
+
+<meta name="description" content="Experiencia que se ve, calidad que se siente.">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- logo intro -->
+<div id="intro">
+
+<img src="logo1.jpg" class="logo-intro" alt="logo porcicola la mona">
+
+<h1>Porcícola La Mona</h1>
+
+<p class="fraseIntro">
+EXPERIENCIA QUE SE VE, CALIDAD QUE SE SIENTE.
+</p>
+
+</div>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo-bar">
+
+<img src="logo1.jpg" class="logo-barra" alt="logo porcicola la mona">
+
+<h2>Porcícola La Mona</h2>
+
+</div>
+
+</header>
+
+
+<!-- BOTON CARRITO FLOTANTE -->
+
+<button class="carritoFlotante" onclick="toggleCarrito()">
+🛒 <span id="contador">0</span>
+</button>
+
+
+<!-- CARRUSEL -->
+
+<div class="carousel">
+
+<div class="slides">
+
+<img src="1.jpeg" class="slide activo" alt="imagen cerdo">
+
+<img src="2.jpeg" class="slide" alt="imagen cerdo">
+
+<img src="3.jpeg" class="slide" alt="imagen cerdo">
+
+</div>
+
+</div>
+
+
+<!-- BOTONES -->
+
+<div class="botonesTop">
+
+<button onclick="mostrarHistoria()">Nuestra Historia</button>
+
+<button onclick="ocultarHistoria()">Ver Marranos</button>
+
+</div>
+
+
+<!-- HISTORIA -->
+
+<section id="historia">
+
+<h2>Nuestra Historia</h2>
+
+<p>
+Porcícola La Mona nace del esfuerzo, la pasión y el amor por el campo.
+Nuestro objetivo es ofrecer animales de calidad, criados con dedicación
+y responsabilidad.
+
+Creemos en el trabajo honesto y en construir confianza con cada cliente.
+</p>
+
+</section>
+
+
+<!-- CATALOGO -->
+
+<input 
+type="text" 
+id="buscador" 
+placeholder="Buscar marrano..." 
+onkeyup="filtrarProductos()">
+
+<div id="catalogo" class="catalogo">
+</div>
+
+
+<!-- CARRITO -->
+
+<div id="carrito" class="carrito">
+
+<h2>Tu Pedido</h2>
+
+<div id="listaCarrito"></div>
+
+<button onclick="finalizarCompra()">
+Finalizar Compra
+</button>
+
+<button onclick="toggleCarrito()">
+Cerrar
+</button>
+
+</div>
+
+
+
+<!-- MENSAJE GRACIAS -->
+
+<div id="gracias">
+
+<h2>🎉 Gracias por tu compra</h2>
+
+<p>Te estamos contactando por WhatsApp</p>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>LS NOVA SYSTEMS</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
